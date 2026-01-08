@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AlphaCore Equity Research Engine",
+  "description": "A professional-grade stock valuation and research platform that uses real-time SEC data and Google Search grounding to perform deep fundamental analysis and DCF valuations.",
+  "requestFramePermissions": []
+}
